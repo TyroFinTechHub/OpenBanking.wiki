@@ -16,7 +16,8 @@ This is a resource that collates information into place so that it help you unde
 ### Concepts
 * Open Data [(Wikipedia)](https://en.wikipedia.org/wiki/Open_data)
 * Open Knowledge Foundation International [website](https://okfn.org/) and [github](https://github.com/okfn)
-
+* Open Data Handbook [read here](http://opendatahandbook.org/)
+* Frictionless Data [About](https://blog.okfn.org/2018/03/27/improving-your-data-publishing-workflow-with-the-frictionless-data-field-guide/) and [Fieldguide](https://frictionlessdata.io/field-guide/)
 * [UK effective 13 Jan 2018] [Open Banking Standards](https://www.openbanking.org.uk)
 * [Europe effective 13 Jan 2018] [PSD2](https://ec.europa.eu/info/law/payment-services-psd-2-directive-eu-2015-2366_en) - Payment Services Directive 2 [(Wikipedia)](https://en.wikipedia.org/wiki/Payment_Services_Directive)
 * [Europe effective 25 May 2018] [GPDR](https://www.eugdpr.org/) - General Data Protection Regulation [(wikipedia)](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)
