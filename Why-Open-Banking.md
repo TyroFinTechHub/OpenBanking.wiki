@@ -14,7 +14,9 @@ Wired Magazine explains: [What Does Open Banking and GDPR mean?](http://www.wire
 This is a resource that collates information into place so that it help you understand what Open Banking means, find useful resources on the reform, and be given tools to participate in these changes. 
 
 ### Concepts
-* Open Data [Wikipedia](https://en.wikipedia.org/wiki/Open_data)
+* Open Data [(Wikipedia)](https://en.wikipedia.org/wiki/Open_data)
+* Open Knowledge Foundation International [website](https://okfn.org/) and [github](https://github.com/okfn)
+
 * [UK effective 13 Jan 2018] [Open Banking Standards](https://www.openbanking.org.uk)
 * [Europe effective 13 Jan 2018] [PSD2](https://ec.europa.eu/info/law/payment-services-psd-2-directive-eu-2015-2366_en) - Payment Services Directive 2 [(Wikipedia)](https://en.wikipedia.org/wiki/Payment_Services_Directive)
 * [Europe effective 25 May 2018] [GPDR](https://www.eugdpr.org/) - General Data Protection Regulation [(wikipedia)](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)
