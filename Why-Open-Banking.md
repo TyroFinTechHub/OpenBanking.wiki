@@ -20,10 +20,11 @@ This is a resource that collates information into place so that it help you unde
 * [Europe effective 25 May 2018] [GPDR](https://www.eugdpr.org/) - General Data Protection Regulation [(wikipedia)](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)
 
 ### APIs for Fintechs
+* [UK Open Banking Trustee](https://www.openbanking.org.uk/)
 * UK Open Banking Data Standards [Developer APIs](https://openbanking.atlassian.net/wiki/spaces/DZ/overview?mode=global)
 * BaBB [How to get a Banking Licence](https://medium.com/babb/progress-update-meeting-with-the-fca-and-pra-2aa6189154ac) 
 
-### What Others have to say
+### What others say
 * [Open Data Institute](https://theodi.org/topic/banking-and-finance/)
 * Chris Skinner (Mar 2017) - [57 Banks and Nothing Wrong?](https://thefinanser.com/2017/03/57-banks-nothing-wrong.html/)
 * McKinsey (Sep 2017) - [Data Sharing and Open Banking](https://www.mckinsey.com/industries/financial-services/our-insights/data-sharing-and-open-banking)
