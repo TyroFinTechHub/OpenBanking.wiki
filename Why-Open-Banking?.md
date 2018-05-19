@@ -14,7 +14,7 @@ Wired Magazine explains: [What Does Open Banking and GDPR mean?](http://www.wire
 This is a resource that collates information into place so that it help you understand what Open Banking means, find useful resources on the reform, and be given tools to participate in these changes. 
 
 ### Concepts
-* Open Data
+* Open Data [Wikipedia](https://en.wikipedia.org/wiki/Open_data)
 * [UK effective 13 Jan 2018] [Open Banking Standards](https://www.openbanking.org.uk)
 * [Europe effective 13 Jan 2018] [PSD2](https://ec.europa.eu/info/law/payment-services-psd-2-directive-eu-2015-2366_en) - Payment Services Directive 2 [(Wikipedia)](https://en.wikipedia.org/wiki/Payment_Services_Directive)
 * [Europe effective 25 May 2018] [GPDR](https://www.eugdpr.org/) - General Data Protection Regulation [(wikipedia)](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)
@@ -27,8 +27,8 @@ This is a resource that collates information into place so that it help you unde
 * [Open Data Institute](https://theodi.org/topic/banking-and-finance/)
 * Chris Skinner (Mar 2017) - [57 Banks and Nothing Wrong?](https://thefinanser.com/2017/03/57-banks-nothing-wrong.html/)
 * McKinsey (Sep 2017) - [Data Sharing and Open Banking](https://www.mckinsey.com/industries/financial-services/our-insights/data-sharing-and-open-banking)
-* Ernst Young AU (Issue 1, 2018) - Open Banking reshaping the Financial Services landscape: are you ready? [website](http://www.ey.com/au/en/industries/financial-services/banking---capital-markets/ey-banking-agenda-issue-1-2018-open-banking) [PDF](http://www.ey.com/Publication/vwLUAssets/EY-open-banking-reshaping-the-financial-services-landscape-are-you-ready/$FILE/EY-open-banking-reshaping-the-financial-services-landscape-are-you-ready.pdf)
-* Ernst Young AU - 
-* Ernst Young UK - FinTech Open Banking Snapshot [PDF](http://www.ey.com/Publication/vwLUAssets/EY-fintech-open-banking-snapshot/$FILE/EY-fintech-open-banking-snapshot.pdf)
+* Ernst & Young AU (Q1, 2018) - Open Banking reshaping the Financial Services landscape [website](http://www.ey.com/au/en/industries/financial-services/banking---capital-markets/ey-banking-agenda-issue-1-2018-open-banking) [PDF](http://www.ey.com/Publication/vwLUAssets/EY-open-banking-reshaping-the-financial-services-landscape-are-you-ready/$FILE/EY-open-banking-reshaping-the-financial-services-landscape-are-you-ready.pdf)
+* Ernst & Young AU - 
+* Ernst & Young UK - FinTech Open Banking Snapshot [PDF](http://www.ey.com/Publication/vwLUAssets/EY-fintech-open-banking-snapshot/$FILE/EY-fintech-open-banking-snapshot.pdf)
 * EY-Seren - [Open Banking Innovation Centre](http://www.ey-seren.com/open-banking)
 * KPMG UK - [Embracing the era of Open Banking](https://home.kpmg.com/uk/en/home/insights/2017/06/open-banking.html)
