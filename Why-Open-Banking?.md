@@ -22,14 +22,14 @@ Wired Magazine explains: [What Does Open Banking and GDPR mean?](http://www.wire
 
 ### APIs for Fintechs
 * UK Open Banking Data Standards [Developer APIs](https://openbanking.atlassian.net/wiki/spaces/DZ/overview?mode=global)
-* How to get a Banking Licence (https://medium.com/babb/progress-update-meeting-with-the-fca-and-pra-2aa6189154ac) 
+* BaBB [How to get a Banking Licence](https://medium.com/babb/progress-update-meeting-with-the-fca-and-pra-2aa6189154ac) 
 
 ### What Others have to say
-* Open Data Institute - https://theodi.org/topic/banking-and-finance/
+* [Open Data Institute](https://theodi.org/topic/banking-and-finance/)
 * Chris Skinner (Mar 2017) - [57 Banks and Nothing Wrong?](https://thefinanser.com/2017/03/57-banks-nothing-wrong.html/)
-* McKinsey (Sep 2017) - [Data Sharing and Open Banking] (https://www.mckinsey.com/industries/financial-services/our-insights/data-sharing-and-open-banking)
+* McKinsey (Sep 2017) - [Data Sharing and Open Banking](https://www.mckinsey.com/industries/financial-services/our-insights/data-sharing-and-open-banking)
 * Ernst Young AU (Issue 1, 2018) - Open Banking reshaping the Financial Services landscape: are you ready? [website](http://www.ey.com/au/en/industries/financial-services/banking---capital-markets/ey-banking-agenda-issue-1-2018-open-banking) [PDF](http://www.ey.com/Publication/vwLUAssets/EY-open-banking-reshaping-the-financial-services-landscape-are-you-ready/$FILE/EY-open-banking-reshaping-the-financial-services-landscape-are-you-ready.pdf)
 * Ernst Young AU - 
-* Ernst Young UK - FinTech Open Banking Snapshot [PDF] (http://www.ey.com/Publication/vwLUAssets/EY-fintech-open-banking-snapshot/$FILE/EY-fintech-open-banking-snapshot.pdf)
-* EY-Seren Open Banking Innovation Centre http://www.ey-seren.com/open-banking
-* KPMG UK - [Embracing the era of Open Banking] (https://home.kpmg.com/uk/en/home/insights/2017/06/open-banking.html)
+* Ernst Young UK - FinTech Open Banking Snapshot [PDF](http://www.ey.com/Publication/vwLUAssets/EY-fintech-open-banking-snapshot/$FILE/EY-fintech-open-banking-snapshot.pdf)
+* EY-Seren - [Open Banking Innovation Centre](http://www.ey-seren.com/open-banking)
+* KPMG UK - [Embracing the era of Open Banking](https://home.kpmg.com/uk/en/home/insights/2017/06/open-banking.html)
