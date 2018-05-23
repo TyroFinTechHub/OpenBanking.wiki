@@ -22,6 +22,9 @@ This is a resource that collates information into place so that it help you unde
 * [EU effective 13 Jan 2018] [PSD2](https://ec.europa.eu/info/law/payment-services-psd-2-directive-eu-2015-2366_en) - Payment Services Directive 2 [(Wikipedia)](https://en.wikipedia.org/wiki/Payment_Services_Directive)
 * [EU effective 25 May 2018] [GPDR](https://www.eugdpr.org/) - General Data Protection Regulation [(wikipedia)](https://en.wikipedia.org/wiki/General_Data_Protection_Regulation)
 
+
+* [Australian Treasury 2017-8] [Review into Open Banking](https://treasury.gov.au/review/review-into-open-banking-in-australia/)
+
 ### APIs for Fintechs
 * [UK Open Banking Trustee](https://www.openbanking.org.uk/)
 * UK Open Banking Data Standards [Developer APIs](https://openbanking.atlassian.net/wiki/spaces/DZ/overview?mode=global)
