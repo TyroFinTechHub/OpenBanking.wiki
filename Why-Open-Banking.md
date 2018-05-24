@@ -29,6 +29,7 @@ This is a resource that collates information into place so that it help you unde
 * [UK Open Banking Trustee](https://www.openbanking.org.uk/)
 * UK Open Banking Data Standards [Developer APIs](https://openbanking.atlassian.net/wiki/spaces/DZ/overview?mode=global)
 * BaBB [How to get a Banking Licence](https://medium.com/babb/progress-update-meeting-with-the-fca-and-pra-2aa6189154ac) 
+* [Open Banking Space](https://blog.openbanking.space/) - a london chat group to share experiences from the ground. 
 
 ### What others say
 * [Open Data Institute](https://theodi.org/topic/banking-and-finance/)
